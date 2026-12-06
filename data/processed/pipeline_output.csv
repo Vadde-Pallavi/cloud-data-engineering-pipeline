@@ -1,0 +1,11 @@
+order_id,customer_id,product,category,quantity,price,order_date,total_amount
+1001,C101,Laptop,Electronics,1,55000,2026-11-01,55000
+1002,C102,Mouse,Accessories,2,500,2026-11-02,1000
+1003,C103,Keyboard,Accessories,1,1200,2026-11-02,1200
+1004,C101,Monitor,Electronics,1,15000,2026-11-03,15000
+1005,C104,Phone,Electronics,2,25000,2026-11-04,50000
+1006,C105,Headphones,Accessories,1,2000,2026-11-05,2000
+1007,C102,Laptop,Electronics,1,55000,2026-11-06,55000
+1008,C106,Mouse,Accessories,3,500,2026-11-07,1500
+1009,C107,Tablet,Electronics,1,30000,2026-11-08,30000
+1010,C103,Keyboard,Accessories,2,1200,2026-11-09,2400

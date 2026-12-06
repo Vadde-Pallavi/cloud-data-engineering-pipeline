@@ -1,0 +1,4 @@
+order_id,customer_id,product,category,quantity,price,order_date,total_amount
+2001,C201,Laptop,Electronics,1,55000,2026-11-01,55000
+2002,C202,Mouse,Accessories,2,500,2026-11-02,1000
+2006,C206,Tablet,Electronics,1,30000,2026-11-06,30000

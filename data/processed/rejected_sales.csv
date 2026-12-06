@@ -1,0 +1,5 @@
+order_id,customer_id,product,category,quantity,price,order_date,rejection_reason
+2003,,Keyboard,Accessories,1,1200,2026-11-03,Missing customer ID; 
+2004,C204,Monitor,Electronics,-1,15000,2026-11-04,Invalid quantity; 
+2005,C205,Phone,Electronics,2,-25000,2026-11-05,Invalid price; 
+2006,C206,Tablet,Electronics,1,30000,2026-11-06,Duplicate order ID; 
